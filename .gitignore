@@ -1,4 +1,5 @@
 node_modules/
+.migration-tools/
 build/
 dist/
 coverage/
